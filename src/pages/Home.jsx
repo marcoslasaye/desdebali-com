@@ -18,7 +18,7 @@ export default function Home() {
         <div className={`container ${styles.authorityContainer}`}>
           <div className={styles.authorityVisual}>
             <img 
-              src="/assets/hero-workspace.png" 
+              src="/assets/hero-workspace.webp" 
               alt="Entorno de trabajo y hotel en Bali" 
               className={styles.authorityImg} 
             />

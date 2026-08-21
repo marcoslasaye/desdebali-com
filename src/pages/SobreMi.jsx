@@ -56,7 +56,7 @@ export default function SobreMi() {
           <div className={styles.heroVisual}>
             <div className={styles.imageCard}>
               <img 
-                src="/assets/hotelmanager.png" 
+                src="/assets/hotelmanager.webp" 
                 alt="Consultor y gestor hotelero en Bali" 
                 className={styles.portraitImg} 
               />

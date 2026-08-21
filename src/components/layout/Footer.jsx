@@ -12,7 +12,7 @@ export default function Footer() {
         {/* Brand Column */}
         <div className={styles.brandCol}>
           <div className={styles.brandHeader}>
-            <img src="/assets/logo.png" alt="Desde Bali" className={styles.logo} />
+            <img src="/assets/logo.webp" alt="Desde Bali" className={styles.logo} />
             <span className={styles.brandName}>Desde Bali</span>
           </div>
           <p className={styles.brandBio}>

@@ -14,7 +14,7 @@ export default function Navbar() {
     <header className={styles.header}>
       <div className={`container ${styles.navContainer}`}>
         <Link to="/" className={styles.logoLink} onClick={closeMenu}>
-          <img src="/assets/logo.png" alt="Desde Bali Logo" className={styles.logoImg} />
+          <img src="/assets/logo.webp" alt="Desde Bali Logo" className={styles.logoImg} />
           <span className={styles.brandTitle}>Desde Bali</span>
         </Link>
 

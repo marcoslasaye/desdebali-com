@@ -105,7 +105,7 @@ export default function Servicios() {
         <div className={`container ${styles.detailedGrid}`}>
           <div className={styles.detailedImgWrapper}>
             <img 
-              src="/assets/screen.png" 
+              src="/assets/services-session.webp" 
               alt="Mesa de trabajo y asesoría" 
               className={styles.detailedImg} 
             />
