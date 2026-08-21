@@ -1,0 +1,167 @@
+.footer {
+  background-color: var(--color-text-main);
+  color: #A0AEC0;
+  padding-top: 64px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.footerGrid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+  gap: 48px;
+  padding-bottom: 48px;
+}
+
+.brandCol {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.brandHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-pill);
+  object-fit: cover;
+  border: 1px solid var(--color-secondary);
+}
+
+.brandName {
+  font-family: var(--font-heading);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-text-white);
+}
+
+.brandBio {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #CBD5E0;
+}
+
+.badgeLocation {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--color-secondary);
+  font-weight: 500;
+}
+
+.locationIcon {
+  color: var(--color-secondary);
+}
+
+.colTitle {
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--color-text-white);
+  margin-bottom: 20px;
+}
+
+.linkList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.linkList a {
+  font-size: 14px;
+  color: #A0AEC0;
+  transition: color var(--transition-fast);
+}
+
+.linkList a:hover {
+  color: var(--color-secondary);
+}
+
+.contactCol {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.contactItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.contactIcon {
+  color: var(--color-secondary);
+}
+
+.contactItem a {
+  color: #E2E8F0;
+  transition: color var(--transition-fast);
+}
+
+.contactItem a:hover {
+  color: var(--color-secondary);
+}
+
+.trustBox {
+  margin-top: 8px;
+  padding: 12px 14px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 12px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: #E2E8F0;
+  line-height: 1.4;
+}
+
+.shieldIcon {
+  color: #10B981;
+  flex-shrink: 0;
+}
+
+.bottomBar {
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 24px 0;
+  background-color: #131715;
+}
+
+.bottomContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #718096;
+}
+
+.legalLinks {
+  display: flex;
+  gap: 12px;
+}
+
+@media (max-width: 900px) {
+  .footerGrid {
+    grid-template-columns: 1fr 1fr;
+    gap: 36px;
+  }
+}
+
+@media (max-width: 600px) {
+  .footerGrid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .bottomContainer {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+}

@@ -1,0 +1,142 @@
+.header {
+  position: sticky;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: var(--navbar-height);
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--color-border);
+  z-index: 100;
+  display: flex;
+  align-items: center;
+}
+
+.navContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logoLink {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+.logoImg {
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-pill);
+  object-fit: cover;
+  border: 2px solid var(--color-primary);
+}
+
+.brandTitle {
+  font-family: var(--font-heading);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--color-primary);
+  letter-spacing: -0.02em;
+}
+
+.desktopNav {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.navLink {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--color-text-muted);
+  transition: color var(--transition-fast);
+  padding: 8px 0;
+  position: relative;
+}
+
+.navLink:hover {
+  color: var(--color-primary);
+}
+
+.active {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.active::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: var(--color-primary);
+  border-radius: 2px;
+}
+
+.desktopCta {
+  display: flex;
+  align-items: center;
+}
+
+.hamburgerBtn {
+  display: none;
+  color: var(--color-text-main);
+  padding: 8px;
+  border-radius: var(--radius-sm);
+  transition: background-color var(--transition-fast);
+}
+
+.hamburgerBtn:hover {
+  background-color: var(--color-bg-alt);
+}
+
+/* Mobile Drawer */
+.mobileMenu {
+  position: absolute;
+  top: var(--navbar-height);
+  left: 0;
+  width: 100%;
+  background-color: var(--color-bg-base);
+  border-bottom: 1px solid var(--color-border);
+  box-shadow: var(--shadow-floating);
+  padding: 24px 0;
+}
+
+.mobileNavLinks {
+  display: flex;
+  flex-direction: column;
+  padding: 0 24px;
+  gap: 16px;
+}
+
+.mobileNavLink {
+  font-size: 17px;
+  font-weight: 500;
+  color: var(--color-text-main);
+  padding: 10px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.mobileActive {
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.mobileCtaWrapper {
+  margin-top: 12px;
+}
+
+@media (max-width: 860px) {
+  .desktopNav,
+  .desktopCta {
+    display: none;
+  }
+
+  .hamburgerBtn {
+    display: flex;
+  }
+}

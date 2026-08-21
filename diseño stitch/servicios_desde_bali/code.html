@@ -1,0 +1,360 @@
+<!DOCTYPE html><html class="light" lang="es"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Servicios - Desde Bali</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Plus+Jakarta+Sans:wght@700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary-container": "#65322d",
+                      "on-tertiary-fixed": "#360e0b",
+                      "primary-fixed": "#b5efd4",
+                      "secondary-container": "#fec489",
+                      "tertiary-fixed": "#ffdad6",
+                      "on-background": "#171d19",
+                      "background": "#f5fbf4",
+                      "on-tertiary": "#ffffff",
+                      "surface-container": "#e9efe9",
+                      "on-tertiary-fixed-variant": "#6c3833",
+                      "secondary-fixed-dim": "#f5bb81",
+                      "inverse-on-surface": "#ecf2eb",
+                      "on-secondary-fixed-variant": "#653e0f",
+                      "on-secondary": "#ffffff",
+                      "surface-tint": "#326853",
+                      "primary-fixed-dim": "#9ad3b9",
+                      "tertiary": "#4a1d19",
+                      "border-subtle": "#E2E8F0",
+                      "on-tertiary-container": "#e29b93",
+                      "on-primary": "#ffffff",
+                      "on-primary-fixed": "#002116",
+                      "on-secondary-container": "#794f1f",
+                      "text-muted": "#4A5568",
+                      "tertiary-fixed-dim": "#feb4ac",
+                      "off-white": "#F7F8F6",
+                      "secondary-fixed": "#ffdcbd",
+                      "on-primary-container": "#81b9a0",
+                      "on-error-container": "#93000a",
+                      "surface-variant": "#dee4dd",
+                      "secondary": "#805524",
+                      "surface": "#f5fbf4",
+                      "outline-variant": "#c0c9c2",
+                      "on-surface-variant": "#404944",
+                      "inverse-primary": "#9ad3b9",
+                      "surface-container-high": "#e4eae3",
+                      "outline": "#707974",
+                      "surface-bright": "#f5fbf4",
+                      "on-surface": "#171d19",
+                      "error-container": "#ffdad6",
+                      "primary": "#003223",
+                      "surface-container-highest": "#dee4dd",
+                      "inverse-surface": "#2c322d",
+                      "on-secondary-fixed": "#2c1600",
+                      "surface-dim": "#d6dcd5",
+                      "surface-container-low": "#eff5ee",
+                      "surface-container-lowest": "#ffffff",
+                      "on-primary-fixed-variant": "#16503d",
+                      "error": "#ba1a1a",
+                      "primary-container": "#0e4a37",
+                      "on-error": "#ffffff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px",
+                      "glass": "12px",
+                      "hero": "16px"
+              },
+              "spacing": {
+                      "stack-sm": "16px",
+                      "gutter": "24px",
+                      "container-max": "1200px",
+                      "margin-mobile": "16px",
+                      "stack-lg": "64px",
+                      "stack-md": "32px"
+              },
+              "fontFamily": {
+                      "micro-trust": ["Inter", "sans-serif"],
+                      "body-lg": ["Inter", "sans-serif"],
+                      "headline-xl": ["Plus Jakarta Sans", "sans-serif"],
+                      "headline-xl-mobile": ["Plus Jakarta Sans", "sans-serif"],
+                      "label-sm": ["Inter", "sans-serif"],
+                      "body-md": ["Inter", "sans-serif"],
+                      "headline-lg": ["Plus Jakarta Sans", "sans-serif"],
+                      "label-md": ["Inter", "sans-serif"]
+              },
+              "fontSize": {
+                      "micro-trust": ["13px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "headline-xl": ["48px", {"lineHeight": "1.15", "fontWeight": "700"}],
+                      "headline-xl-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                      "label-sm": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                      "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                      "label-md": ["14px", {"lineHeight": "1.2", "fontWeight": "600"}]
+              },
+              "boxShadow": {
+                  "soft": "0 10px 30px rgba(0,0,0,0.05)"
+              }
+            }
+          }
+        }
+      </script>
+<style>
+          .glass-panel {
+              background: rgba(255, 255, 255, 0.85);
+              backdrop-filter: blur(8px);
+              border: 1px solid rgba(255, 255, 255, 0.5);
+          }
+      </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased">
+<!-- TopNavBar -->
+<nav class="bg-background/80 backdrop-blur-md dark:bg-on-background/80 shadow-sm sticky docked full-width top-0 z-50">
+<div class="flex justify-between items-center w-full px-gutter max-w-container-max mx-auto h-20">
+<div class="flex items-center gap-4">
+<img alt="Desde Bali Logo" class="h-10 w-auto rounded-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1VsjEpwMpeDdHSFiFy0gqLcOfQFaCYLrGNtFOrLhR9aHkrrrJsEQIJYt9huHx17iE-eaqE7O_fa8TUThxnwrHywBEseqIMb8ZMbOeMfxHw5YvFSYIRnRERNugUxudWaAYbRbiaoTKud7YWshpmVW_9JbY0vguLuN68ZmiSG0aiNPtURdC5h1YnG16vhSRC9ZQBnLtcxzsvqM9rC_UAdSqpYNr1pCnUm43zM05KeDO9irerOG5UHVB2GBoM">
+<span class="font-headline-lg text-headline-lg font-bold text-primary dark:text-primary-fixed">Desde Bali</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-primary dark:text-primary-fixed font-bold border-b-2 border-primary dark:border-primary-fixed pb-1 font-body-md text-body-md hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">Servicios</a>
+<a class="text-on-surface-variant dark:text-outline-variant font-body-md text-body-md hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">Sobre mí</a>
+<a class="text-on-surface-variant dark:text-outline-variant font-body-md text-body-md hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">Contacto</a>
+</div>
+<div class="flex items-center">
+<button class="bg-primary-container text-on-primary px-6 py-3 rounded-lg font-label-md text-label-md font-semibold hover:bg-primary transition-all duration-200 hover:-translate-y-0.5 shadow-sm">Consultoría</button>
+</div>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="px-margin-mobile md:px-gutter max-w-container-max mx-auto py-stack-lg flex flex-col md:flex-row items-center gap-12">
+<div class="w-full md:w-1/2 flex flex-col items-start">
+<div class="bg-primary-container/10 text-primary-container px-4 py-1.5 rounded-full font-label-sm text-label-sm uppercase mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-[14px]">public</span>
+                    Metodología Pragmática
+                </div>
+<h1 class="font-headline-xl-mobile md:font-headline-xl text-headline-xl-mobile md:text-headline-xl text-primary mb-6">
+                    Servicios de Consultoría Especializada
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8">
+                    Soluciones reales y aterrizadas para tu traslado o inversión en Bali. Evita errores costosos con asesoramiento basado en experiencia local directa y legalidad estricta.
+                </p>
+<button class="bg-primary-container text-on-primary px-8 py-4 rounded-lg font-label-md text-label-md font-semibold hover:bg-primary transition-all duration-200 hover:-translate-y-0.5 shadow-md flex items-center gap-2">
+                    Reserva tu sesión ahora
+                    <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<div class="mt-8 flex items-center gap-4">
+<div class="flex -space-x-3">
+<img class="w-10 h-10 rounded-full border-2 border-background object-cover" data-alt="A close up professional headshot of a satisfied male client with a subtle smile, warm natural lighting, tropical background out of focus, modern corporate style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCi37xhzWEYD96Sme8J94YDPiNkj-qwYvxY70p6WU3rtuIx1I_DV6uAwvL_6OPO9Zjzdnyp4_L2gk7VCFcD_G_i7xaDv9AYUe2Bs1on7lEd9V-knqK1HPH1RyMfe2XNEMUH5KLEPbSO6S80x63-IunwD38ShpAacY9yfH48JKoG063JgtsunlsnfJLFMHnB8MtdNQeUfEkngzioWaGutQhtRnF7p-jgAAJKyBPJIEJtgfNvy9xF48tN">
+<img class="w-10 h-10 rounded-full border-2 border-background object-cover" data-alt="A close up professional headshot of a female entrepreneur looking confident, bright daylight, minimal modern office setting in Bali." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZXQR4Ui5d8zrDj72Hj_mU4CNs61VRShy4Xt24BsJSBfAj-7BRxNTIrPRl4bhpEYyjEuHe32tNrF4jlpBGOdgPO6BX16W9SI6VQCxm-YbUbBO6rZn4QyCasj-Bo1PCJPY3CBpiHqI4Nc9aHZryH402NolMICec98Y-_E5GDSyn_0TIeiJMY_M71mILPU_RD-Fufzm5yEUSYku-dDzhdmFTKTzDvix6QRoe-Ydf9xUJSQnafmPXIM-o">
+<img class="w-10 h-10 rounded-full border-2 border-background object-cover" data-alt="A professional headshot of a couple smiling slightly, warm tropical lighting, relaxed yet sophisticated vibe." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOuNZZNeO-ibxoF_S1YUUI1To_8Az75LVbhluYGlpeZNHC2g7mNlBHUWqmwgCO4Gc-lume2-y5NKRlBim9-WhwY2YgXYlvNJWr-a-U_wZpPPRUdz_swPPIRFD2zztR-KB1raneokQreKQcLpQIHvb-lkJubHVGZs0HPhpsYjLVe8F8qAliDlFEXuk2C9cQRxwvIejIBxKHvuTlXFWplegMNFSFs4hK52kvMtwKnOzne-Wj_AhUm1HK">
+</div>
+<div class="font-micro-trust text-micro-trust text-on-surface-variant">
+                        +50 procesos de relocación exitosos
+                    </div>
+</div>
+</div>
+<div class="w-full md:w-1/2 relative">
+<img alt="Reunión de consultoría" class="w-full h-auto aspect-[3/4] object-cover rounded-hero shadow-lg" src="https://lh3.googleusercontent.com/aida/AEtjO1X5HFXhKTTS5Gyb_koNKxk_eFEyk3sFYJud-i8CmidE6hyfr1pnaovWLEG4CjJ0zVD9UFQdDdnugucq9Y9BdZaoQ3a_azh7w1I7eflOMiEGfID7B4ZxAOADxONjc5NDEgr42sHbrEaNTUpJSnnK3PFENLNDx4-6s0_VG5OpgM316V82ucMH4bNTbvNN_novsCinw7wNWJijn27BBD2GkLiw7PSdas9-paSUMbj95ptOwujh60uoobteFA">
+<div class="absolute bottom-6 left-6 right-6 glass-panel rounded-glass p-6 flex items-start gap-4">
+<div class="bg-[#C28E58]/10 p-3 rounded-full shrink-0">
+<span class="material-symbols-outlined text-[#C28E58]">verified_user</span>
+</div>
+<div>
+<h3 class="font-label-md text-label-md text-primary mb-1">Asesoramiento Verificado</h3>
+<p class="font-micro-trust text-micro-trust text-on-surface-variant">Información contrastada con agencias locales y experiencia en gestión real en Indonesia.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 1:1 Consulting -->
+<section class="bg-surface-container-low py-stack-lg">
+<div class="px-margin-mobile md:px-gutter max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+<div class="order-2 md:order-1 relative">
+<div class="absolute inset-0 bg-primary-container/5 rounded-hero transform translate-x-4 translate-y-4"></div>
+<img class="relative w-full aspect-square object-cover rounded-hero z-10 shadow-sm" data-alt="A top down view of a neat modern wooden desk, a sleek laptop showing a spreadsheet, a minimalist notebook with a pen, a cup of artisanal coffee, warm natural light filtering through leaves, clean luxury aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_O-C5ulkhgyYTidz3psmhagj3HDqiomzEhhbGN8OFbO4TUdDlWVXeRy3EdUjyd2c-USXtaDXgtAOgaQEhDArn9xyEB1Tepoo2VBD7hROXF5SOAcU2x5xnuJ8rluSpt8dPZXMvrb5y2Nj-0c6R1hoEAZAqH5IvlER9ulghnCUKAeAJscnbGSV56mgWW_gf3z2ZhS71jRuzhQho3gcL943apQY6wZXuGDIqVjjsXLeqbxDl5rRQoUtU">
+</div>
+<div class="order-1 md:order-2">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-6">Consultoría 1:1 Personalizada</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                            Una hora de inmersión total en tu proyecto. Resolvemos dudas específicas sobre visados, áreas de residencia, costos de vida reales y tramitación documental.
+                        </p>
+<ul class="space-y-4 mb-8">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary-container">check_circle</span>
+<span class="font-body-md text-body-md">Análisis previo de tu situación.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary-container">check_circle</span>
+<span class="font-body-md text-body-md">Resolución de dudas legales y logísticas.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary-container">check_circle</span>
+<span class="font-body-md text-body-md">Grabación de la sesión y hoja de ruta.</span>
+</li>
+</ul>
+<button class="bg-transparent border border-outline text-on-surface px-6 py-3 rounded-lg font-label-md text-label-md font-semibold hover:bg-surface-container-high transition-all duration-200">Ver disponibilidad</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Pricing Bento Grid -->
+<section class="py-stack-lg px-margin-mobile md:px-gutter max-w-container-max mx-auto">
+<div class="text-center mb-12">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Planes y Tarifas</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">Elige el nivel de acompañamiento que necesitas para asegurar el éxito de tu proyecto en Bali.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Exploración -->
+<div class="bg-surface rounded-glass p-8 shadow-soft border border-border-subtle flex flex-col">
+<h3 class="font-headline-md text-[24px] font-bold text-primary mb-2">Exploración</h3>
+<p class="font-body-sm text-[14px] text-on-surface-variant mb-6">Para dudas concretas y primer contacto.</p>
+<div class="mb-6">
+<span class="font-headline-lg text-headline-lg font-bold text-on-surface">€95</span>
+<span class="text-on-surface-variant text-sm">/ sesión</span>
+</div>
+<ul class="space-y-3 mb-8 flex-1">
+<li class="flex items-center gap-2 font-micro-trust text-micro-trust text-on-surface">
+<span class="material-symbols-outlined text-primary-container text-[18px]">check</span> Sesión de 60 minutos
+                        </li>
+<li class="flex items-center gap-2 font-micro-trust text-micro-trust text-on-surface">
+<span class="material-symbols-outlined text-primary-container text-[18px]">check</span> Grabación en video
+                        </li>
+<li class="flex items-center gap-2 font-micro-trust text-micro-trust text-on-surface">
+<span class="material-symbols-outlined text-primary-container text-[18px]">check</span> Enlaces a recursos clave
+                        </li>
+</ul>
+<button class="w-full bg-transparent border border-outline text-on-surface px-4 py-3 rounded-lg font-label-md text-label-md font-semibold hover:bg-surface-container-high transition-colors">Agendar Sesión</button>
+</div>
+<!-- Relocación Total -->
+<div class="bg-primary-container rounded-glass p-8 shadow-md flex flex-col relative transform md:-translate-y-4">
+<div class="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-[#C28E58] text-white px-4 py-1 rounded-full font-label-sm text-label-sm uppercase tracking-wide">Más Elegido</div>
+<h3 class="font-headline-md text-[24px] font-bold text-on-primary mb-2">Relocación Total</h3>
+<p class="font-body-sm text-[14px] text-primary-fixed-dim mb-6">Acompañamiento integral de principio a fin.</p>
+<div class="mb-6">
+<span class="font-headline-lg text-headline-lg font-bold text-on-primary">€450</span>
+</div>
+<ul class="space-y-3 mb-8 flex-1">
+<li class="flex items-center gap-2 font-micro-trust text-micro-trust text-on-primary">
+<span class="material-symbols-outlined text-[#C28E58] text-[18px]">check</span> 4 Sesiones estratégicas
+                        </li>
+<li class="flex items-center gap-2 font-micro-trust text-micro-trust text-on-primary">
+<span class="material-symbols-outlined text-[#C28E58] text-[18px]">check</span> Gestión de visado (Kitas)
+                        </li>
+<li class="flex items-center gap-2 font-micro-trust text-micro-trust text-on-primary">
+<span class="material-symbols-outlined text-[#C28E58] text-[18px]">check</span> Asesoría en vivienda
+                        </li>
+<li class="flex items-center gap-2 font-micro-trust text-micro-trust text-on-primary">
+<span class="material-symbols-outlined text-[#C28E58] text-[18px]">check</span> Soporte WhatsApp 30 días
+                        </li>
+</ul>
+<button class="w-full bg-on-primary text-primary-container px-4 py-3 rounded-lg font-label-md text-label-md font-semibold hover:bg-off-white transition-colors">Comenzar Plan</button>
+</div>
+<!-- Inversión & Negocios -->
+<div class="bg-surface rounded-glass p-8 shadow-soft border border-border-subtle flex flex-col">
+<h3 class="font-headline-md text-[24px] font-bold text-primary mb-2">Inversión &amp; Negocios</h3>
+<p class="font-body-sm text-[14px] text-on-surface-variant mb-6">Para emprendedores y sector hotelero.</p>
+<div class="mb-6">
+<span class="font-headline-lg text-headline-lg font-bold text-on-surface">Consultar</span>
+</div>
+<ul class="space-y-3 mb-8 flex-1">
+<li class="flex items-center gap-2 font-micro-trust text-micro-trust text-on-surface">
+<span class="material-symbols-outlined text-primary-container text-[18px]">check</span> Creación de PT PMA (Empresa)
+                        </li>
+<li class="flex items-center gap-2 font-micro-trust text-micro-trust text-on-surface">
+<span class="material-symbols-outlined text-primary-container text-[18px]">check</span> Análisis de viabilidad
+                        </li>
+<li class="flex items-center gap-2 font-micro-trust text-micro-trust text-on-surface">
+<span class="material-symbols-outlined text-primary-container text-[18px]">check</span> Contacto con notarios locales
+                        </li>
+<li class="flex items-center gap-2 font-micro-trust text-micro-trust text-on-surface">
+<span class="material-symbols-outlined text-primary-container text-[18px]">check</span> Gestión operativa hotelera
+                        </li>
+</ul>
+<button class="w-full bg-transparent border border-outline text-on-surface px-4 py-3 rounded-lg font-label-md text-label-md font-semibold hover:bg-surface-container-high transition-colors">Solicitar Presupuesto</button>
+</div>
+</div>
+</section>
+<!-- Authority Section -->
+<section class="bg-surface-container-highest py-stack-lg relative overflow-hidden">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary-container/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3"></div>
+<div class="px-margin-mobile md:px-gutter max-w-container-max mx-auto relative z-10">
+<div class="flex flex-col md:flex-row gap-12 items-center">
+<div class="w-full md:w-1/3">
+<div class="bg-primary-container text-on-primary p-8 rounded-glass shadow-lg">
+<span class="material-symbols-outlined text-[48px] text-[#C28E58] mb-4">assured_workload</span>
+<h3 class="font-headline-lg text-headline-lg mb-4">¿Por qué yo?</h3>
+<p class="font-body-md text-body-md opacity-90">
+                                Como gestor hotelero en activo en Bali, mi visión no es la de un turista, sino la de un profesional que lidia diariamente con la administración local, contrataciones y normativas.
+                            </p>
+</div>
+</div>
+<div class="w-full md:w-2/3 grid grid-cols-1 sm:grid-cols-2 gap-6">
+<div class="bg-surface p-6 rounded-glass border border-border-subtle flex items-start gap-4">
+<span class="material-symbols-outlined text-primary-container mt-1">real_estate_agent</span>
+<div>
+<h4 class="font-label-md text-label-md text-primary mb-2">Conocimiento del Terreno</h4>
+<p class="font-micro-trust text-micro-trust text-on-surface-variant">Experiencia real negociando contratos de tierras y gestionando propiedades de alto nivel.</p>
+</div>
+</div>
+<div class="bg-surface p-6 rounded-glass border border-border-subtle flex items-start gap-4">
+<span class="material-symbols-outlined text-primary-container mt-1">gavel</span>
+<div>
+<h4 class="font-label-md text-label-md text-primary mb-2">Rigor Legal</h4>
+<p class="font-micro-trust text-micro-trust text-on-surface-variant">Trabajo directo con notarios y agencias de inmigración contrastadas. Cero áreas grises.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ -->
+<section class="py-stack-lg px-margin-mobile md:px-gutter max-w-container-max mx-auto max-w-3xl">
+<h2 class="font-headline-lg text-headline-lg text-primary text-center mb-8">Preguntas Frecuentes</h2>
+<div class="space-y-4">
+<details class="group bg-surface p-6 rounded-glass border border-border-subtle shadow-sm cursor-pointer">
+<summary class="flex justify-between items-center font-label-md text-label-md text-on-surface list-none">
+                        ¿Puedo trabajar en Bali con visado de turista?
+                        <span class="material-symbols-outlined group-open:rotate-180 transition-transform text-on-surface-variant">expand_more</span>
+</summary>
+<p class="mt-4 font-body-md text-body-md text-on-surface-variant">
+                        No. Trabajar con visado de turista es ilegal y puede resultar en deportación. Existen visados específicos (KITAS) para nómadas digitales o inversores que trataremos en detalle en la consultoría.
+                    </p>
+</details>
+<details class="group bg-surface p-6 rounded-glass border border-border-subtle shadow-sm cursor-pointer">
+<summary class="flex justify-between items-center font-label-md text-label-md text-on-surface list-none">
+                        ¿Es seguro invertir en propiedades en Indonesia?
+                        <span class="material-symbols-outlined group-open:rotate-180 transition-transform text-on-surface-variant">expand_more</span>
+</summary>
+<p class="mt-4 font-body-md text-body-md text-on-surface-variant">
+                        Sí, siempre y cuando se utilicen los vehículos legales adecuados (como una empresa PT PMA) o contratos de arrendamiento a largo plazo bien estructurados ante notario. Te asesoro sobre los formatos correctos.
+                    </p>
+</details>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-surface-container-highest border-t border-outline-variant dark:border-outline full-width">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-gutter py-stack-md max-w-container-max mx-auto">
+<div class="font-headline-lg text-headline-lg font-bold text-primary dark:text-primary-fixed mb-4 md:mb-0">
+                Desde Bali
+            </div>
+<div class="font-label-md text-label-md text-on-surface dark:text-on-surface-variant text-center md:text-left mb-4 md:mb-0">
+                © 2024 Desde Bali. Todos los derechos reservados.
+            </div>
+<div class="flex gap-4">
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed underline transition-all" href="#">LinkedIn</a>
+</div>
+</div>
+</footer>
+</body></html>
