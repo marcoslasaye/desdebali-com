@@ -72,15 +72,27 @@ export default function ServicesPreview({ showAll = false }) {
                 </ul>
 
                 <div className={styles.ctaWrapper}>
-                  <Button
-                    to={service.ctaLink}
-                    variant={isHighlight ? 'secondary' : 'outline'}
-                    size="lg"
-                    fullWidth
-                    icon={<ArrowRight size={16} />}
-                  >
-                    {service.ctaText}
-                  </Button>
+                  {service.paypalUrl ? (
+                    <Button
+                      href={service.paypalUrl}
+                      variant={isHighlight ? 'secondary' : 'primary'}
+                      size="lg"
+                      fullWidth
+                      icon={<ArrowRight size={16} />}
+                    >
+                      {service.ctaText}
+                    </Button>
+                  ) : (
+                    <Button
+                      to={service.ctaLink}
+                      variant="outline"
+                      size="lg"
+                      fullWidth
+                      icon={<ArrowRight size={16} />}
+                    >
+                      {service.ctaText}
+                    </Button>
+                  )}
                 </div>
               </Card>
             );

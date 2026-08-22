@@ -83,15 +83,27 @@ export default function Servicios() {
                   </ul>
 
                   <div className={styles.ctaWrapper}>
-                    <Button
-                      to={service.ctaLink}
-                      variant={isHighlight ? 'secondary' : 'outline'}
-                      size="lg"
-                      fullWidth
-                      icon={<ArrowRight size={16} />}
-                    >
-                      {service.ctaText}
-                    </Button>
+                    {service.paypalUrl ? (
+                      <Button
+                        href={service.paypalUrl}
+                        variant={isHighlight ? 'secondary' : 'primary'}
+                        size="lg"
+                        fullWidth
+                        icon={<ArrowRight size={16} />}
+                      >
+                        {service.ctaText}
+                      </Button>
+                    ) : (
+                      <Button
+                        to={service.ctaLink}
+                        variant="outline"
+                        size="lg"
+                        fullWidth
+                        icon={<ArrowRight size={16} />}
+                      >
+                        {service.ctaText}
+                      </Button>
+                    )}
                   </div>
                 </Card>
               );
@@ -119,8 +131,8 @@ export default function Servicios() {
               Durante la videollamada vamos directamente al grano: analizamos la viabilidad, te muestro costes reales desglosados y te alerto sobre los riesgos y trámites necesarios. Al finalizar, recibes la grabación completa y la hoja de ruta con contactos verificados.
             </p>
             <div className={styles.actionBtn}>
-              <Button to="/contacto?plan=exploracion" variant="primary" size="md">
-                Agendar Sesión 1:1 (€95)
+              <Button href="https://paypal.me/marcoslopezsapitri/95EUR" variant="primary" size="md" icon={<ArrowRight size={16} />}>
+                Pagar Sesión 1:1 con PayPal (95€)
               </Button>
             </div>
           </div>

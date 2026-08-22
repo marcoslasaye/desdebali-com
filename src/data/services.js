@@ -8,9 +8,10 @@ export const servicesData = [
     period: '/ sesión',
     popular: false,
     highlight: false,
-    ctaText: 'Agendar Sesión',
+    ctaText: 'Pagar con PayPal (95€)',
+    paypalUrl: 'https://paypal.me/marcoslopezsapitri/95EUR',
     ctaLink: '/contacto?plan=exploracion',
-    whatsappMessage: 'Hola, me interesa agendar una sesión de Exploración (€95) para consultar dudas sobre Bali.',
+    whatsappMessage: 'Hola Marcos, he realizado el pago de la sesión de Exploración (95€) por PayPal y me gustaría agendar la fecha.',
     features: [
       'Sesión 1 a 1 de 60 minutos vía Google Meet',
       'Resolución de dudas sobre visados, costes y zonas',
@@ -28,9 +29,10 @@ export const servicesData = [
     popular: true,
     badge: 'Más Elegido',
     highlight: true,
-    ctaText: 'Comenzar Plan',
+    ctaText: 'Contratar Plan (450€)',
+    paypalUrl: 'https://paypal.me/marcoslopezsapitri/450EUR',
     ctaLink: '/contacto?plan=relocacion',
-    whatsappMessage: 'Hola, quiero contratar el plan de Relocación Total (€450) para planificar mi mudanza a Bali.',
+    whatsappMessage: 'Hola Marcos, he contratado el plan de Relocación Total (450€) por PayPal. Te escribo para comenzar el proceso.',
     features: [
       '4 Sesiones estratégicas individuales de 60 min',
       'Guía paso a paso en gestión de visado (Kitas / B211A)',
@@ -49,6 +51,7 @@ export const servicesData = [
     popular: false,
     highlight: false,
     ctaText: 'Solicitar Presupuesto',
+    paypalUrl: null,
     ctaLink: '/contacto?plan=inversion',
     whatsappMessage: 'Hola, tengo un proyecto de inversión/negocios en Bali y me gustaría solicitar una consultoría a medida.',
     features: [
@@ -81,6 +84,6 @@ export const faqs = [
   },
   {
     question: '¿Cuáles son las formas de pago?',
-    answer: 'Aceptamos transferencia bancaria europea (SEPA/IBAN), tarjeta y próximamente checkout directo por PayPal.'
+    answer: 'Puedes abonar tu sesión o plan directamente y con total seguridad a través de PayPal (mediante tarjeta de crédito, débito o saldo de tu cuenta), o por transferencia bancaria SEPA.'
   }
 ];

@@ -1,4 +1,4 @@
-﻿.checkoutBox {
+.checkoutBox {
   background-color: var(--color-bg-alt);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-lg);
@@ -44,4 +44,28 @@
 .shield {
   color: #10B981;
   flex-shrink: 0;
+}
+
+.postPaymentNote {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-top: 12px;
+  border-top: 1px solid var(--color-border);
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+
+.waLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #25D366;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+.waLink:hover {
+  text-decoration: underline;
 }
