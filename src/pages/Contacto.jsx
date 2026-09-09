@@ -3,7 +3,23 @@ import { useSearchParams } from 'react-router-dom';
 import { Send, CheckCircle2, MessageCircle, Mail, MapPin, AlertCircle } from 'lucide-react';
 import Button from '../components/ui/Button';
 import Card from '../components/ui/Card';
+import SEO from '../components/seo/SEO';
 import styles from './Contacto.module.css';
+
+const contactoSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ContactPage',
+  'name': 'Contacto — Desde Bali',
+  'description': 'Contacta directamente para solicitar consultoría personalizada, dudas sobre visados o proyectos de inversión en Bali.',
+  'url': 'https://desdebali.com/contacto',
+  'mainEntity': {
+    '@type': 'ProfessionalService',
+    'name': 'Desde Bali',
+    'telephone': '+6282235392829',
+    'email': 'info@desdebali.com',
+    'areaServed': 'Bali, Indonesia'
+  }
+};
 
 export default function Contacto() {
   const [searchParams] = useSearchParams();
@@ -51,6 +67,12 @@ export default function Contacto() {
 
   return (
     <div className={styles.pageWrapper}>
+      <SEO
+        title="Contacto & Consultas Directas"
+        description="Ponte en contacto para resolver tus dudas sobre visados, alquileres o inversión hotelera en Bali con asesoría experta y transparente."
+        pathname="/contacto"
+        schema={contactoSchema}
+      />
       <section className={styles.headerSection}>
         <div className={`container ${styles.headerContainer}`}>
           <h1 className={styles.title}>Hablemos de tu proyecto en Bali</h1>
@@ -203,7 +225,7 @@ export default function Contacto() {
 
               <div className={styles.directList}>
                 <a 
-                  href="https://wa.me/6281234567890?text=Hola%20quiero%20hacer%20una%20consulta%20directa"
+                  href="https://wa.me/6282235392829?text=Hola%20quiero%20hacer%20una%20consulta%20directa"
                   target="_blank"
                   rel="noopener noreferrer"
                   className={styles.directItem}

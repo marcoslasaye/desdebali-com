@@ -1,0 +1,6 @@
+# robots.txt for DesdeBali.com
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://desdebali.com/sitemap.xml

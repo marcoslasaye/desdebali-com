@@ -4,7 +4,42 @@ import { servicesData, faqs } from '../data/services';
 import Card from '../components/ui/Card';
 import Button from '../components/ui/Button';
 import Badge from '../components/ui/Badge';
+import SEO from '../components/seo/SEO';
 import styles from './Servicios.module.css';
+
+const serviciosSchema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Service',
+      'name': 'Asesoría y Consultoría para Vivir e Invertir en Bali',
+      'provider': {
+        '@type': 'ProfessionalService',
+        'name': 'Desde Bali',
+        'url': 'https://desdebali.com'
+      },
+      'serviceType': 'Consultoría de Relocación e Inversión',
+      'offers': servicesData.map(service => ({
+        '@type': 'Offer',
+        'name': service.title,
+        'description': service.subtitle,
+        'price': service.price === 'A Medida' ? '0' : service.price,
+        'priceCurrency': 'EUR'
+      }))
+    },
+    {
+      '@type': 'FAQPage',
+      'mainEntity': faqs.map(faq => ({
+        '@type': 'Question',
+        'name': faq.question,
+        'acceptedAnswer': {
+          '@type': 'Answer',
+          'text': faq.answer
+        }
+      }))
+    }
+  ]
+};
 
 export default function Servicios() {
   const [openFaq, setOpenFaq] = useState(null);
@@ -15,6 +50,12 @@ export default function Servicios() {
 
   return (
     <div className={styles.pageWrapper}>
+      <SEO
+        title="Planes de Consultoría y Tarifas en Bali"
+        description="Conoce los planes de asesoría 1 a 1 para vivir, gestionar visados, alquilar villa o invertir en Indonesia de forma 100% legal y segura."
+        pathname="/servicios"
+        schema={serviciosSchema}
+      />
       {/* Header */}
       <section className={styles.headerSection}>
         <div className={`container ${styles.headerContainer}`}>

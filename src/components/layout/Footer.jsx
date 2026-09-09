@@ -51,7 +51,7 @@ export default function Footer() {
           <h4 className={styles.colTitle}>Contacto Directo</h4>
           <div className={styles.contactItem}>
             <MessageCircle size={18} className={styles.contactIcon} />
-            <a href="https://wa.me/6281234567890?text=Hola%20quiero%20informaci%C3%B3n%20sobre%20asesor%C3%ADa%20en%20Bali" target="_blank" rel="noopener noreferrer">
+            <a href="https://wa.me/6282235392829?text=Hola%20quiero%20informaci%C3%B3n%20sobre%20asesor%C3%ADa%20en%20Bali" target="_blank" rel="noopener noreferrer">
               WhatsApp Directo
             </a>
           </div>

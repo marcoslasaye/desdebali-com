@@ -6,7 +6,7 @@ import styles from './PayPalCheckout.module.css';
 export default function PayPalCheckout({ planId = 'exploracion', amount = '95', currency = 'EUR' }) {
   const paypalUrl = `https://paypal.me/marcoslopezsapitri/${amount}${currency}`;
   const whatsappMessage = encodeURIComponent(`Hola Marcos, he realizado el pago de ${amount}€ por PayPal y me gustaría coordinar la sesión.`);
-  const whatsappUrl = `https://wa.me/6281234567890?text=${whatsappMessage}`;
+  const whatsappUrl = `https://wa.me/6282235392829?text=${whatsappMessage}`;
 
   return (
     <div className={styles.checkoutBox}>

@@ -2,7 +2,25 @@ import React from 'react';
 import { ShieldCheck, CheckCircle2, ArrowRight, Scale, Eye, Wrench } from 'lucide-react';
 import Button from '../components/ui/Button';
 import Card from '../components/ui/Card';
+import SEO from '../components/seo/SEO';
 import styles from './SobreMi.module.css';
+
+const sobreMiSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfilePage',
+  'mainEntity': {
+    '@type': 'Person',
+    'name': 'Marcos López Sapitri',
+    'jobTitle': 'Gestor Hotelero & Consultor de Inversión y Relocación',
+    'worksFor': {
+      '@type': 'Organization',
+      'name': 'Desde Bali'
+    },
+    'description': 'Especialista en operativa local, gestión hotelera, visados e inversión en Indonesia.',
+    'image': 'https://desdebali.com/assets/hotelmanager.webp',
+    'url': 'https://desdebali.com/sobre-mi'
+  }
+};
 
 export default function SobreMi() {
   const pillars = [
@@ -25,6 +43,13 @@ export default function SobreMi() {
 
   return (
     <div className={styles.pageWrapper}>
+      <SEO
+        title="Sobre Mí — Marcos López | Gestor Hotelero y Consultor en Bali"
+        description="Conoce mi trayectoria como gestor hotelero en Bali y cómo puedo ayudarte a evitar errores legales y financieros en tu llegada a Indonesia."
+        pathname="/sobre-mi"
+        image="/assets/hotelmanager.webp"
+        schema={sobreMiSchema}
+      />
       {/* Hero Section */}
       <section className={styles.heroSection}>
         <div className={`container ${styles.heroGrid}`}>

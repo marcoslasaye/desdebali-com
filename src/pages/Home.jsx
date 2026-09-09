@@ -2,15 +2,48 @@ import React from 'react';
 import { ArrowRight, ShieldCheck, CheckCircle2, Building, MessageSquareQuote } from 'lucide-react';
 import Hero from '../components/sections/Hero';
 import TrustBar from '../components/sections/TrustBar';
+import TopicClusters from '../components/sections/TopicClusters';
 import ServicesPreview from '../components/sections/ServicesPreview';
 import Button from '../components/ui/Button';
 import Card from '../components/ui/Card';
+import SEO from '../components/seo/SEO';
 import styles from './Home.module.css';
+
+const homeSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfessionalService',
+  'name': 'Desde Bali — Consultoría & Asesoría en Indonesia',
+  'image': 'https://desdebali.com/assets/hero-workspace.webp',
+  'description': 'Asesoramiento experto, real y operativo para vivir, invertir o trasladarte a Bali e Indonesia sin sorpresas. De la mano de un gestor hotelero en activo.',
+  'url': 'https://desdebali.com',
+  'telephone': '+6282235392829',
+  'priceRange': '95€ - 450€',
+  'address': {
+    '@type': 'PostalAddress',
+    'addressLocality': 'Bali',
+    'addressCountry': 'ID'
+  },
+  'founder': {
+    '@type': 'Person',
+    'name': 'Marcos López Sapitri',
+    'jobTitle': 'Gestor Hotelero y Asesor de Relocación en Indonesia'
+  }
+};
 
 export default function Home() {
   return (
     <div className={styles.homePage}>
+      <SEO
+        title="Asesoría & Consultoría en Indonesia | Vivir e Invertir"
+        description="Asesoramiento experto, real y operativo para vivir, invertir o trasladarte a Bali e Indonesia sin sorpresas. De la mano de un gestor hotelero en activo."
+        pathname="/"
+        schema={homeSchema}
+      />
       <Hero />
+
+      {/* Topic Pillars / Clusters - Immediate Above-The-Fold Hub */}
+      <TopicClusters />
+
       <TrustBar />
 
       {/* Authority Section: Gestor Hotelero en Bali */}
@@ -114,7 +147,7 @@ export default function Home() {
                 Ver Planes de Consultoría
               </Button>
               <Button 
-                href="https://wa.me/6281234567890?text=Hola%20quiero%20hacer%20una%20consulta%20sobre%20Bali" 
+                href="https://wa.me/6282235392829?text=Hola%20quiero%20hacer%20una%20consulta%20sobre%20Bali" 
                 variant="white" 
                 size="lg"
               >

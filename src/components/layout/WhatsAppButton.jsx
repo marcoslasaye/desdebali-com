@@ -3,7 +3,7 @@ import { MessageCircle } from 'lucide-react';
 import styles from './WhatsAppButton.module.css';
 
 export default function WhatsAppButton() {
-  const phoneNumber = '6281234567890'; // Número de WhatsApp para Bali (+62)
+  const phoneNumber = '6282235392829'; // Número de WhatsApp para Bali (+62)
   const defaultText = encodeURIComponent('¡Hola! Me gustaría hacer una consulta sobre la asesoría para trasladarme o invertir en Bali.');
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${defaultText}`;
 
