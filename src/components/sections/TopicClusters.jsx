@@ -58,7 +58,7 @@ const clusters = [
 
 export default function TopicClusters() {
   return (
-    <section className={styles.section}>
+    <section id="areas" className={styles.section}>
       <div className={`container ${styles.container}`}>
         <div className={styles.header}>
           <div className={styles.tagline}>Pilares de Asesoramiento</div>
@@ -70,7 +70,8 @@ export default function TopicClusters() {
 
         <div className={styles.grid}>
           {clusters.map((cluster) => (
-            <Card key={cluster.id} padding="lg" hover className={styles.clusterCard}>
+            <div key={cluster.id} id={cluster.id} className={styles.clusterAnchorWrapper}>
+              <Card padding="lg" hover className={styles.clusterCard}>
               <div className={styles.cardTop}>
                 <div className={styles.iconWrapper}>
                   {cluster.icon}
@@ -99,6 +100,7 @@ export default function TopicClusters() {
                 </Button>
               </div>
             </Card>
+          </div>
           ))}
         </div>
       </div>

@@ -4,7 +4,7 @@
   left: 0;
   width: 100%;
   height: var(--navbar-height);
-  background: rgba(255, 255, 255, 0.92);
+  background: rgba(255, 255, 255, 0.95);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--color-border);
@@ -45,7 +45,7 @@
 .desktopNav {
   display: flex;
   align-items: center;
-  gap: 32px;
+  gap: 28px;
 }
 
 .navLink {
@@ -55,6 +55,7 @@
   transition: color var(--transition-fast);
   padding: 8px 0;
   position: relative;
+  text-decoration: none;
 }
 
 .navLink:hover {
@@ -75,6 +76,117 @@
   height: 2px;
   background-color: var(--color-primary);
   border-radius: 2px;
+}
+
+/* Dropdown Navigation */
+.dropdownWrapper {
+  position: relative;
+  padding: 8px 0;
+}
+
+.dropdownTrigger {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--color-text-muted);
+  text-decoration: none;
+  cursor: pointer;
+  transition: color var(--transition-fast);
+}
+
+.dropdownTrigger:hover,
+.dropdownWrapper:hover .dropdownTrigger {
+  color: var(--color-primary);
+}
+
+.chevron {
+  transition: transform 0.2s ease;
+  margin-top: 1px;
+}
+
+.chevronRotated {
+  transform: rotate(180deg);
+}
+
+.dropdownMenu {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: -20px;
+  width: 290px;
+  background-color: #FFFFFF;
+  border-radius: var(--radius-lg, 0.75rem);
+  border: 1px solid var(--color-border);
+  box-shadow: 0 14px 34px -4px rgba(15, 23, 42, 0.12);
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  z-index: 110;
+  animation: fadeIn 0.18s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.dropdownItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: var(--radius-md, 0.5rem);
+  text-decoration: none;
+  transition: background-color var(--transition-fast);
+}
+
+.dropdownItem:hover {
+  background-color: var(--color-teal-light, #F0FDFA);
+}
+
+.itemIcon {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  background-color: #F8FAFC;
+  color: var(--color-teal, #0D9488);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.dropdownItem:hover .itemIcon {
+  background-color: #FFFFFF;
+}
+
+.itemText {
+  display: flex;
+  flex-direction: column;
+}
+
+.itemTitle {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--color-navy, #0F172A);
+  line-height: 1.3;
+}
+
+.itemSubtitle {
+  font-size: 11.5px;
+  color: var(--color-text-muted, #64748B);
+  line-height: 1.35;
+  margin-top: 2px;
 }
 
 .desktopCta {
@@ -103,27 +215,63 @@
   background-color: var(--color-bg-base);
   border-bottom: 1px solid var(--color-border);
   box-shadow: var(--shadow-floating);
-  padding: 24px 0;
+  padding: 20px 0;
+  max-height: calc(100vh - var(--navbar-height));
+  overflow-y: auto;
 }
 
 .mobileNavLinks {
   display: flex;
   flex-direction: column;
   padding: 0 24px;
-  gap: 16px;
+  gap: 12px;
 }
 
 .mobileNavLink {
-  font-size: 17px;
+  font-size: 16px;
   font-weight: 500;
   color: var(--color-text-main);
-  padding: 10px 0;
-  border-bottom: 1px solid var(--color-border);
+  padding: 8px 0;
+  text-decoration: none;
 }
 
 .mobileActive {
   color: var(--color-primary);
   font-weight: 700;
+}
+
+.mobileClusterGroup {
+  background-color: var(--color-bg-alt, #F8FAFC);
+  border-radius: var(--radius-md, 0.5rem);
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 4px 0;
+}
+
+.mobileGroupTitle {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-teal, #0D9488);
+}
+
+.mobileSubLink {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text-main);
+  text-decoration: none;
+  padding: 4px 0;
+}
+
+.mobileSubIcon {
+  color: var(--color-teal, #0D9488);
+  flex-shrink: 0;
 }
 
 .mobileCtaWrapper {
